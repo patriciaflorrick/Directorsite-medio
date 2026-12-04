@@ -23,3 +23,22 @@
   display: block;
   width: 100%;
   margin-top: 1.5rem; }
+// Upcoming engagements: set apart from the body text with an indent and a small bullet.
+.about-body .engagements {
+  list-style: none;
+  margin: 0 0 1rem 1.25rem;
+  padding: 0; }
+  .about-body .engagements li {
+    list-style: none;
+    position: relative;
+    padding-left: 1rem;
+    margin-bottom: .75rem; }
+    .about-body .engagements li:before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .7em;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background-color: #16213e; }
