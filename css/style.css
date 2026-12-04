@@ -9836,3 +9836,48 @@ a {
       .site-footer .social li a:hover {
         background: #000;
         color: #fff; }
+
+/* Top-of-page photo: the section takes the photo's own shape on every screen, */
+/* so the whole photo is always visible (no cropping, no black bars). */
+/* The photo stays still; the title drifts and fades on scroll (js/custom.js). */
+.hero.v-h-full {
+  height: auto;
+  min-height: 0;
+  padding: 0; }
+  .hero.v-h-full .img-bg {
+    -webkit-transform: none !important;
+    transform: none !important; }
+  .hero.v-h-full .img-bg img {
+    position: static;
+    display: block;
+    width: 100%;
+    height: auto;
+    -webkit-transform: none;
+    transform: none; }
+  .hero.v-h-full > .container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 70px;
+    will-change: transform, opacity; }
+    .hero.v-h-full > .container > .row {
+      height: auto;
+      min-height: 0;
+      padding: 0;
+      width: 100%; }
+  @media (max-width: 767.98px) {
+    .hero.v-h-full > .container {
+      padding-top: 60px; }
+    .hero.v-h-full .heading-2 {
+      font-size: 32px; }
+    .hero.v-h-full .heading-1 {
+      font-size: 22px; }
+    .hero.v-h-full h1, .hero.v-h-full .lead {
+      margin-bottom: .35rem !important; }
+    .hero.v-h-full .lead {
+      font-size: 1rem; } }

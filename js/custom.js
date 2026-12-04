@@ -12,6 +12,27 @@
 
 	var rellax = new Rellax('.rellax');
 
+	// Top-of-page photo: the title drifts down slightly and fades as you scroll.
+	var heroTitleScroll = function() {
+		var hero = document.querySelector('.hero.v-h-full');
+		var title = hero && hero.querySelector(':scope > .container');
+		if (!title) return;
+		if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+		var ticking = false;
+		var update = function() {
+			ticking = false;
+			var h = hero.offsetHeight || 1;
+			var y = Math.min(Math.max(window.pageYOffset, 0), h);
+			title.style.transform = 'translate3d(0,' + (y * 0.35) + 'px,0)';
+			title.style.opacity = Math.max(1 - (y / h) * 1.4, 0);
+		};
+		window.addEventListener('scroll', function() {
+			if (!ticking) { ticking = true; requestAnimationFrame(update); }
+		}, { passive: true });
+		update();
+	};
+	heroTitleScroll();
+
 	var preloader = function() {
 
 		var loader = document.querySelector('.loader');
