@@ -1,0 +1,25 @@
+// About page: photos sit to the right of the text, headshot level with the
+// first line, Opera Holland Park photo below it. Space to the right is kept.
+.about-body .about-photos {
+  float: right;
+  width: 340px;
+  margin: 0 0 1rem 2.5rem; }
+  .about-body .about-photos img {
+    display: block;
+    width: 100%;
+    margin-bottom: 1.5rem; }
+.about-body {
+  max-width: 920px; }
+.about-body > :not(.about-photos) {
+  max-width: 520px; }
+@media (max-width: 991.98px) {
+  .about-body .about-photos {
+    width: 42%;
+    margin: .3rem 0 .75rem 1rem; }
+    .about-body .about-photos img {
+      margin-bottom: .75rem; } }
+.about-body .about-photo-end {
+  clear: both;
+  display: block;
+  width: 100%;
+  margin-top: 1.5rem; }

@@ -9881,3 +9881,48 @@ a {
       margin-bottom: .35rem !important; }
     .hero.v-h-full .lead {
       font-size: 1rem; } }
+
+/* Readability: darker, slightly heavier body text (was thin #808080). */
+body {
+  color: #4f4f4f;
+  font-weight: 400; }
+
+/* Spacing: smaller gaps between the top photo, content and footer. */
+.section {
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem; }
+  @media (max-width: 767.98px) {
+    .section {
+      padding-top: 2.5rem;
+      padding-bottom: 2.5rem; } }
+.section + .section {
+  padding-top: 0; }
+.site-footer {
+  padding: 40px 0;
+  color: #6b6b6b; }
+
+/* About page: photos sit to the right of the text, headshot level with the */
+/* first line, Opera Holland Park photo below it. Space to the right is kept. */
+.about-body .about-photos {
+  float: right;
+  width: 340px;
+  margin: 0 0 1rem 2.5rem; }
+  .about-body .about-photos img {
+    display: block;
+    width: 100%;
+    margin-bottom: 1.5rem; }
+.about-body {
+  max-width: 920px; }
+.about-body > :not(.about-photos) {
+  max-width: 520px; }
+@media (max-width: 991.98px) {
+  .about-body .about-photos {
+    width: 42%;
+    margin: .3rem 0 .75rem 1rem; }
+    .about-body .about-photos img {
+      margin-bottom: .75rem; } }
+.about-body .about-photo-end {
+  clear: both;
+  display: block;
+  width: 100%;
+  margin-top: 1.5rem; }

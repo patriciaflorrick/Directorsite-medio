@@ -24,3 +24,8 @@ of github.com/patriciaflorrick/Directorsite-medio.
 - Keep the same header/nav/footer markup across all pages; when adding a page, add it to the nav on every page.
 - Give every image a meaningful `alt` (production name + company).
 - Don't commit `.DS_Store` files.
+
+## Web-sized photos
+Pages use resized copies in `images/web/full/` (max 2400px: top-of-page photos and lightbox links)
+and `images/web/thumb/` (max 1200px: gallery and inline photos). Originals in `images/<production>/`
+are kept untouched. When adding a photo, add both web versions (JPEG, quality ~80, EXIF orientation applied).
